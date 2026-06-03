@@ -1,0 +1,497 @@
+feedback_id,faculty_id,faculty_name,department,experience_years,course,semester,academic_year,feedback_category,feedback_text,sentiment,rating,student_year,response_date
+FBK0458,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 2,2023-24,motivation,"Shows zero enthusiasm, making even interesting subjects feel boring.",negative,2.5,1st Year,2022-10-27
+FBK0074,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 8,2023-24,assessment,Grading is fair and transparent with clear rubrics provided.,positive,4.2,4th Year,2024-07-02
+FBK0232,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 3,2024-25,availability,Makes extra time available before exams to help struggling students.,positive,4.8,4th Year,2024-07-29
+FBK0176,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 1,2022-23,motivation,"Does not connect the subject to real life, making it feel pointless.",negative,1.1,1st Year,2023-03-09
+FBK0238,FAC005,Dr. Vikram Nair,Data Science,6,Deep Learning,Semester 5,2022-23,availability,Available during office hours but difficult to reach at other times.,neutral,3.3,1st Year,2021-08-05
+FBK0424,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 2,2024-25,assessment,Assignments are challenging but relevant and well-designed.,positive,4.7,4th Year,2021-08-13
+FBK0156,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 6,2021-22,motivation,Encourages students to explore the subject beyond the curriculum.,positive,4.7,2nd Year,2023-05-18
+FBK0056,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 2,2022-23,teaching,Rarely uses examples and the teaching feels very theoretical and dry.,negative,1.5,2nd Year,2022-09-17
+FBK0322,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 5,2022-23,motivation,Incredibly inspiring; motivates students to push beyond their limits.,positive,4.0,3rd Year,2022-02-15
+FBK0010,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 4,2023-24,availability,Somewhat accessible but additional availability would be helpful.,neutral,3.0,4th Year,2024-09-08
+FBK0105,FAC003,Dr. Suresh Patel,Electronics,9,Signal Processing,Semester 7,2022-23,teaching,Explains concepts with remarkable clarity and real-world examples.,positive,4.2,2nd Year,2024-05-23
+FBK0371,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 7,2024-25,availability,Available during office hours but difficult to reach at other times.,neutral,3.3,2nd Year,2024-02-01
+FBK0405,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 1,2022-23,assessment,Assignment feedback is vague and unhelpful for improvement.,negative,2.7,2nd Year,2022-02-24
+FBK0193,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 6,2023-24,behavior,"Very encouraging and creates a positive, inclusive classroom environment.",positive,4.0,1st Year,2022-10-27
+FBK0102,FAC003,Dr. Suresh Patel,Electronics,9,Signal Processing,Semester 6,2024-25,motivation,Passionate about the subject and the enthusiasm is contagious.,positive,3.9,1st Year,2023-04-04
+FBK0269,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 6,2021-22,availability,Makes extra time available before exams to help struggling students.,positive,3.9,3rd Year,2023-07-29
+FBK0452,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 1,2021-22,motivation,Encourages students to explore the subject beyond the curriculum.,positive,3.8,1st Year,2021-10-27
+FBK0031,FAC001,Dr. Ramesh Kumar,Computer Science,15,Data Structures,Semester 1,2024-25,availability,Responds to student queries promptly even outside class hours.,positive,4.3,1st Year,2021-10-29
+FBK0138,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 7,2024-25,motivation,"Shows zero enthusiasm, making even interesting subjects feel boring.",negative,1.2,4th Year,2023-04-30
+FBK0487,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 2,2022-23,availability,Rarely available outside class; office hours are frequently cancelled.,negative,1.3,4th Year,2023-11-09
+FBK0266,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Geotechnics,Semester 2,2023-24,availability,Makes extra time available before exams to help struggling students.,positive,4.3,2nd Year,2021-10-29
+FBK0372,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 3,2021-22,assessment,Provides detailed and constructive feedback on all assignments.,positive,4.4,4th Year,2022-05-21
+FBK0491,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 7,2022-23,teaching,Lectures are informative but slightly difficult to follow at times.,neutral,3.2,1st Year,2021-10-19
+FBK0073,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 8,2024-25,motivation,A true mentor who believes in every student's potential to succeed.,positive,4.7,1st Year,2021-12-08
+FBK0064,FAC002,Prof. Anitha Rao,Mathematics,22,Calculus,Semester 3,2022-23,professionalism,Follows the course plan rigorously and respects students' time.,positive,4.0,2nd Year,2024-01-26
+FBK0094,FAC002,Prof. Anitha Rao,Mathematics,22,Linear Algebra,Semester 3,2023-24,availability,Somewhat accessible but additional availability would be helpful.,neutral,3.0,1st Year,2024-07-06
+FBK0369,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 1,2023-24,availability,Makes extra time available before exams to help struggling students.,positive,4.2,4th Year,2024-01-09
+FBK0480,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 1,2024-25,professionalism,Handles administrative tasks efficiently and without delay.,positive,4.4,2nd Year,2024-02-13
+FBK0078,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 2,2021-22,assessment,Assignment feedback is vague and unhelpful for improvement.,negative,2.1,3rd Year,2024-01-18
+FBK0069,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 3,2023-24,motivation,Motivation level is average; does the job without going the extra mile.,neutral,3.5,4th Year,2024-01-09
+FBK0440,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 4,2023-24,professionalism,Dresses professionally and sets a great example for students.,positive,4.7,4th Year,2022-05-30
+FBK0077,FAC002,Prof. Anitha Rao,Mathematics,22,Linear Algebra,Semester 5,2021-22,assessment,Grading is fair and transparent with clear rubrics provided.,positive,4.2,1st Year,2024-07-08
+FBK0141,FAC003,Dr. Suresh Patel,Electronics,9,Signal Processing,Semester 8,2023-24,professionalism,Unprepared for lectures; seems to improvise rather than plan.,negative,1.8,1st Year,2022-08-26
+FBK0003,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 7,2023-24,behavior,Treats all students with equal respect and professionalism.,positive,4.7,3rd Year,2022-04-15
+FBK0332,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 2,2022-23,assessment,Assignments are challenging but relevant and well-designed.,positive,4.8,2nd Year,2023-10-08
+FBK0080,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 2,2022-23,availability,Always available during office hours and beyond for student help.,positive,4.0,1st Year,2024-07-17
+FBK0210,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 8,2022-23,motivation,Students leave the class feeling less interested than when they arrived.,negative,2.0,4th Year,2022-03-30
+FBK0183,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 8,2021-22,professionalism,"Cancels classes often, disrupting the course schedule significantly.",negative,2.7,2nd Year,2021-10-16
+FBK0315,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 4,2024-25,behavior,Unprofessional behavior that makes students feel unwelcome.,negative,1.5,4th Year,2022-01-17
+FBK0287,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 4,2023-24,communication,Explains course expectations clearly at the beginning of the semester.,positive,4.3,1st Year,2024-08-26
+FBK0196,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 8,2023-24,assessment,The grading criteria is never clearly communicated to students.,negative,1.7,3rd Year,2024-02-15
+FBK0437,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 4,2021-22,motivation,Incredibly inspiring; motivates students to push beyond their limits.,positive,4.6,3rd Year,2023-12-14
+FBK0034,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 5,2023-24,assessment,Provides detailed and constructive feedback on all assignments.,positive,4.7,2nd Year,2023-05-04
+FBK0495,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 8,2021-22,professionalism,Handles administrative tasks efficiently and without delay.,positive,4.6,3rd Year,2021-10-17
+FBK0001,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 2,2021-22,teaching,Covers the syllabus thoroughly and ensures every student understands.,positive,4.1,4th Year,2021-08-05
+FBK0012,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 8,2023-24,professionalism,Frequently comes late to class without any prior notice or apology.,negative,1.7,1st Year,2022-01-21
+FBK0333,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 1,2022-23,availability,Available during office hours but difficult to reach at other times.,neutral,3.5,4th Year,2023-07-03
+FBK0174,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 3,2021-22,communication,Speaks too softly; students at the back cannot hear the lectures.,negative,2.4,3rd Year,2024-06-23
+FBK0085,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 3,2021-22,availability,Very approachable; students feel comfortable seeking help anytime.,positive,4.6,1st Year,2022-05-06
+FBK0354,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 6,2021-22,communication,Communication is poor and instructions for assignments are unclear.,negative,2.4,3rd Year,2023-08-20
+FBK0433,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 6,2022-23,availability,Available during office hours but difficult to reach at other times.,neutral,3.2,2nd Year,2022-08-04
+FBK0447,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 1,2023-24,availability,Available during office hours but difficult to reach at other times.,neutral,3.2,4th Year,2024-02-22
+FBK0389,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 2,2021-22,availability,Makes extra time available before exams to help struggling students.,positive,4.2,3rd Year,2024-07-24
+FBK0118,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 3,2024-25,teaching,Uses innovative teaching methods that make learning enjoyable.,positive,3.9,4th Year,2023-06-30
+FBK0019,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 4,2022-23,communication,Always responsive to emails and maintains clear communication.,positive,3.8,1st Year,2021-10-24
+FBK0422,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 5,2021-22,professionalism,Handles administrative tasks efficiently and without delay.,positive,4.2,2nd Year,2024-07-02
+FBK0407,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 2,2021-22,professionalism,Frequently comes late to class without any prior notice or apology.,negative,2.1,1st Year,2022-01-24
+FBK0492,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 6,2023-24,teaching,Skips important portions of the syllabus without explanation.,negative,2.6,2nd Year,2022-07-04
+FBK0300,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 3,2024-25,motivation,A true mentor who believes in every student's potential to succeed.,positive,4.1,1st Year,2022-12-20
+FBK0219,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 3,2021-22,teaching,Makes every lecture interesting with relevant industry examples.,positive,4.7,2nd Year,2023-09-12
+FBK0430,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 1,2024-25,availability,Very hard to reach; does not respond to emails for days.,negative,2.7,4th Year,2024-04-07
+FBK0040,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 4,2023-24,communication,Rarely responds to emails or messages sent by students.,negative,2.4,2nd Year,2022-01-08
+FBK0448,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 2,2022-23,teaching,"The professor breaks down difficult theories into simple, understandable steps.",positive,4.2,1st Year,2021-10-13
+FBK0204,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 1,2022-23,motivation,Always highlights the real-world importance of what is being taught.,positive,4.2,3rd Year,2024-07-08
+FBK0278,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 8,2024-25,assessment,Takes weeks to return graded assignments with no explanation.,negative,2.4,4th Year,2024-05-30
+FBK0154,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 6,2023-24,motivation,Always highlights the real-world importance of what is being taught.,positive,4.4,3rd Year,2023-08-03
+FBK0350,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 3,2022-23,professionalism,Professionalism is adequate though organizational skills could improve.,neutral,3.2,3rd Year,2023-06-05
+FBK0071,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 6,2022-23,professionalism,Very disorganized; syllabus and deadlines change constantly.,negative,1.6,4th Year,2022-08-09
+FBK0276,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 1,2024-25,assessment,Exam questions are directly aligned with what is taught in class.,positive,4.0,2nd Year,2023-11-15
+FBK0249,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Geotechnics,Semester 8,2023-24,availability,Somewhat accessible but additional availability would be helpful.,neutral,3.5,3rd Year,2022-11-18
+FBK0488,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 7,2024-25,teaching,"The professor breaks down difficult theories into simple, understandable steps.",positive,4.2,3rd Year,2021-09-26
+FBK0133,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 6,2021-22,teaching,Difficult to understand the explanations given during lectures.,negative,2.5,4th Year,2023-05-26
+FBK0091,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 5,2023-24,professionalism,Frequently comes late to class without any prior notice or apology.,negative,1.8,1st Year,2023-09-06
+FBK0070,FAC002,Prof. Anitha Rao,Mathematics,22,Linear Algebra,Semester 2,2023-24,availability,Somewhat accessible but additional availability would be helpful.,neutral,3.2,4th Year,2022-10-13
+FBK0490,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 6,2022-23,behavior,Creates a stressful classroom atmosphere with an authoritarian style.,negative,1.3,1st Year,2022-04-19
+FBK0403,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 5,2022-23,motivation,Motivation level is average; does the job without going the extra mile.,neutral,3.0,1st Year,2021-09-02
+FBK0246,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 4,2021-22,assessment,Takes weeks to return graded assignments with no explanation.,negative,2.5,3rd Year,2023-07-13
+FBK0079,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 8,2021-22,availability,Very approachable; students feel comfortable seeking help anytime.,positive,5.0,1st Year,2023-08-30
+FBK0083,FAC002,Prof. Anitha Rao,Mathematics,22,Calculus,Semester 7,2024-25,communication,Great at giving clear instructions for assignments and projects.,positive,3.9,4th Year,2023-01-18
+FBK0461,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 1,2023-24,behavior,Patient with students who ask repeated questions during lectures.,positive,5.0,2nd Year,2022-08-28
+FBK0451,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 5,2024-25,communication,Does not communicate changes to schedule or syllabus in advance.,negative,1.1,4th Year,2023-12-11
+FBK0482,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 5,2022-23,professionalism,"Always punctual, well-prepared, and highly professional in conduct.",positive,4.1,1st Year,2021-06-15
+FBK0132,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 2,2021-22,assessment,Assessment methods are standard; nothing exceptional or problematic.,neutral,3.6,1st Year,2023-11-02
+FBK0308,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 7,2021-22,teaching,Covers the syllabus thoroughly and ensures every student understands.,positive,4.7,1st Year,2021-06-03
+FBK0302,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 2,2024-25,behavior,Unprofessional behavior that makes students feel unwelcome.,negative,1.7,3rd Year,2023-06-26
+FBK0125,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 6,2021-22,motivation,The professor is adequate but does not particularly inspire students.,neutral,2.9,2nd Year,2022-11-26
+FBK0342,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 3,2021-22,teaching,The professor covers the syllabus but the delivery could be more engaging.,neutral,3.6,3rd Year,2022-02-06
+FBK0428,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 4,2021-22,communication,Difficult to understand due to an unclear speaking style.,negative,1.2,4th Year,2022-08-16
+FBK0127,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 5,2024-25,behavior,Maintains a professional yet warm attitude in every interaction.,positive,4.1,1st Year,2021-10-03
+FBK0291,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 7,2024-25,communication,Excellent presentation skills; very articulate and easy to understand.,positive,4.2,2nd Year,2024-08-21
+FBK0382,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 1,2022-23,motivation,Demotivates students with constant negative feedback and criticism.,negative,2.4,2nd Year,2022-07-17
+FBK0087,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 6,2023-24,behavior,Rude and dismissive towards students who ask questions in class.,negative,2.1,1st Year,2021-12-05
+FBK0076,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 5,2023-24,teaching,Does not explain concepts clearly; students are left confused.,negative,1.3,1st Year,2022-07-03
+FBK0435,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 5,2024-25,behavior,Creates a stressful classroom atmosphere with an authoritarian style.,negative,2.7,1st Year,2024-05-06
+FBK0016,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 2,2021-22,teaching,Decent teaching style but could benefit from more practical examples.,neutral,3.1,4th Year,2021-10-20
+FBK0248,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 2,2024-25,assessment,"Grading is fine overall, though feedback could be more detailed.",neutral,3.1,2nd Year,2022-07-24
+FBK0383,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 4,2023-24,professionalism,"Always punctual, well-prepared, and highly professional in conduct.",positive,4.3,3rd Year,2024-01-07
+FBK0020,FAC001,Dr. Ramesh Kumar,Computer Science,15,Data Structures,Semester 6,2021-22,motivation,Demotivates students with constant negative feedback and criticism.,negative,1.1,2nd Year,2022-12-23
+FBK0321,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 5,2022-23,teaching,One of the best teachers I have had; always well-prepared for class.,positive,3.9,1st Year,2021-06-26
+FBK0484,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 6,2023-24,communication,Great at giving clear instructions for assignments and projects.,positive,4.1,4th Year,2022-07-23
+FBK0057,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 6,2024-25,availability,Very hard to reach; does not respond to emails for days.,negative,1.1,4th Year,2021-10-06
+FBK0228,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 2,2023-24,motivation,Encourages students to explore the subject beyond the curriculum.,positive,4.0,3rd Year,2022-08-27
+FBK0392,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 1,2024-25,professionalism,Professionalism is adequate though organizational skills could improve.,neutral,3.4,3rd Year,2022-11-14
+FBK0330,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 4,2024-25,availability,Very approachable; students feel comfortable seeking help anytime.,positive,4.1,3rd Year,2024-03-07
+FBK0221,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 3,2024-25,professionalism,Follows the course plan rigorously and respects students' time.,positive,4.4,2nd Year,2021-08-14
+FBK0319,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 2,2023-24,teaching,Skips important portions of the syllabus without explanation.,negative,2.1,1st Year,2024-04-13
+FBK0421,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 1,2022-23,availability,Makes extra time available before exams to help struggling students.,positive,4.0,4th Year,2024-03-12
+FBK0375,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 7,2021-22,assessment,Assessment methods are standard; nothing exceptional or problematic.,neutral,3.3,4th Year,2022-04-03
+FBK0026,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 5,2024-25,availability,Makes extra time available before exams to help struggling students.,positive,4.1,4th Year,2022-04-14
+FBK0230,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 2,2021-22,motivation,"Shows zero enthusiasm, making even interesting subjects feel boring.",negative,1.9,1st Year,2024-06-26
+FBK0181,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 6,2024-25,assessment,Assignments are challenging but relevant and well-designed.,positive,4.0,1st Year,2023-05-24
+FBK0434,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 3,2023-24,behavior,Discourages participation by mocking incorrect student answers.,negative,2.7,1st Year,2023-05-23
+FBK0155,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 2,2023-24,availability,Rarely available outside class; office hours are frequently cancelled.,negative,2.4,1st Year,2024-07-17
+FBK0043,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 3,2023-24,assessment,"Grading is fine overall, though feedback could be more detailed.",neutral,3.6,1st Year,2022-01-09
+FBK0411,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 8,2023-24,assessment,Exam questions are directly aligned with what is taught in class.,positive,4.4,2nd Year,2021-06-06
+FBK0275,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 6,2024-25,assessment,Assignments are challenging but relevant and well-designed.,positive,5.0,3rd Year,2023-08-14
+FBK0486,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 3,2021-22,motivation,Incredibly inspiring; motivates students to push beyond their limits.,positive,4.7,2nd Year,2024-04-07
+FBK0476,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 4,2024-25,availability,Shows little interest in helping students outside of regular classes.,negative,2.6,2nd Year,2024-09-06
+FBK0226,FAC005,Dr. Vikram Nair,Data Science,6,Deep Learning,Semester 1,2023-24,motivation,Passionate about the subject and the enthusiasm is contagious.,positive,4.4,4th Year,2022-09-26
+FBK0312,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 7,2024-25,availability,Very approachable; students feel comfortable seeking help anytime.,positive,4.6,2nd Year,2021-11-25
+FBK0415,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 3,2023-24,professionalism,Frequently comes late to class without any prior notice or apology.,negative,1.0,3rd Year,2023-11-14
+FBK0408,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 3,2022-23,availability,Always available during office hours and beyond for student help.,positive,4.5,1st Year,2023-02-07
+FBK0323,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 1,2023-24,motivation,The class feels like a chore; there is no inspiration whatsoever.,negative,2.3,4th Year,2022-12-10
+FBK0023,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 8,2022-23,availability,Rarely available outside class; office hours are frequently cancelled.,negative,1.4,4th Year,2022-06-11
+FBK0325,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 2,2022-23,professionalism,Unprepared for lectures; seems to improvise rather than plan.,negative,1.3,1st Year,2021-08-30
+FBK0047,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 3,2023-24,availability,Very hard to reach; does not respond to emails for days.,negative,1.3,4th Year,2024-06-27
+FBK0032,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 2,2022-23,behavior,Patient with students who ask repeated questions during lectures.,positive,4.0,3rd Year,2023-01-05
+FBK0114,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 3,2022-23,motivation,The professor is adequate but does not particularly inspire students.,neutral,3.3,4th Year,2024-07-16
+FBK0334,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 7,2021-22,availability,Available during office hours but difficult to reach at other times.,neutral,3.4,1st Year,2023-11-08
+FBK0439,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 1,2023-24,availability,Responds to student queries promptly even outside class hours.,positive,5.0,2nd Year,2023-11-25
+FBK0303,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 8,2023-24,availability,Somewhat accessible but additional availability would be helpful.,neutral,3.4,1st Year,2024-05-30
+FBK0058,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 1,2024-25,communication,Responds to emails but the replies are often very brief.,neutral,3.6,4th Year,2021-06-13
+FBK0256,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Geotechnics,Semester 1,2021-22,behavior,Creates a stressful classroom atmosphere with an authoritarian style.,negative,2.6,4th Year,2021-06-25
+FBK0025,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 4,2024-25,professionalism,Generally professional but occasionally arrives slightly late.,neutral,3.2,1st Year,2022-05-04
+FBK0018,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 6,2024-25,behavior,"Shows clear favoritism towards certain students, which is unfair.",negative,2.3,4th Year,2022-02-03
+FBK0173,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 1,2023-24,professionalism,Very disorganized; syllabus and deadlines change constantly.,negative,2.8,1st Year,2023-05-08
+FBK0067,FAC002,Prof. Anitha Rao,Mathematics,22,Calculus,Semester 1,2023-24,teaching,The professor frequently goes off-topic and wastes class time.,negative,2.5,4th Year,2023-06-29
+FBK0406,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 6,2021-22,communication,Does not communicate changes to schedule or syllabus in advance.,negative,1.9,4th Year,2022-11-06
+FBK0412,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 3,2021-22,teaching,Teaching pace is too fast and difficult to follow for most students.,negative,2.5,1st Year,2021-12-25
+FBK0095,FAC002,Prof. Anitha Rao,Mathematics,22,Calculus,Semester 3,2024-25,availability,Always available during office hours and beyond for student help.,positive,4.4,3rd Year,2024-04-08
+FBK0149,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 6,2022-23,professionalism,Very disorganized; syllabus and deadlines change constantly.,negative,2.2,4th Year,2021-10-18
+FBK0469,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 2,2023-24,availability,Available during office hours but difficult to reach at other times.,neutral,2.9,3rd Year,2024-08-29
+FBK0024,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 2,2021-22,assessment,Grading is inconsistent and biased without clear justification.,negative,1.8,1st Year,2021-12-09
+FBK0235,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 6,2024-25,availability,Very approachable; students feel comfortable seeking help anytime.,positive,4.7,4th Year,2023-07-14
+FBK0472,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 3,2023-24,communication,Always responsive to emails and maintains clear communication.,positive,4.1,1st Year,2022-09-15
+FBK0194,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 2,2022-23,motivation,Motivation level is average; does the job without going the extra mile.,neutral,3.0,2nd Year,2022-05-17
+FBK0006,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 2,2022-23,communication,Speaks too softly; students at the back cannot hear the lectures.,negative,2.2,1st Year,2023-07-19
+FBK0117,FAC003,Dr. Suresh Patel,Electronics,9,Signal Processing,Semester 7,2021-22,motivation,Always highlights the real-world importance of what is being taught.,positive,4.9,2nd Year,2021-09-01
+FBK0046,FAC001,Dr. Ramesh Kumar,Computer Science,15,Data Structures,Semester 5,2023-24,motivation,Neither demotivating nor particularly inspiring in class.,neutral,3.2,4th Year,2023-03-31
+FBK0017,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 3,2023-24,professionalism,"Cancels classes often, disrupting the course schedule significantly.",negative,1.2,4th Year,2022-08-08
+FBK0483,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 6,2024-25,behavior,Creates a stressful classroom atmosphere with an authoritarian style.,negative,1.0,3rd Year,2022-01-05
+FBK0355,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 7,2024-25,behavior,Patient with students who ask repeated questions during lectures.,positive,4.2,3rd Year,2022-05-23
+FBK0004,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 2,2023-24,communication,Responds to emails but the replies are often very brief.,neutral,3.0,3rd Year,2022-11-24
+FBK0398,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 3,2022-23,behavior,Treats all students with equal respect and professionalism.,positive,4.8,3rd Year,2023-09-17
+FBK0343,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 7,2024-25,teaching,"Teaching is average; some topics are explained well, others not so much.",neutral,3.0,1st Year,2023-07-24
+FBK0061,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 3,2024-25,availability,Rarely available outside class; office hours are frequently cancelled.,negative,1.2,2nd Year,2021-09-11
+FBK0111,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 2,2021-22,motivation,Encourages students to explore the subject beyond the curriculum.,positive,4.6,3rd Year,2023-11-20
+FBK0317,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 8,2021-22,professionalism,Professionalism is adequate though organizational skills could improve.,neutral,3.2,1st Year,2021-10-17
+FBK0262,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Surveying,Semester 1,2022-23,availability,Always available during office hours and beyond for student help.,positive,4.6,3rd Year,2021-07-03
+FBK0030,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 4,2023-24,motivation,Students leave the class feeling less interested than when they arrived.,negative,1.6,2nd Year,2022-11-26
+FBK0471,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 1,2022-23,behavior,Patient with students who ask repeated questions during lectures.,positive,4.4,4th Year,2022-05-06
+FBK0186,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 5,2023-24,teaching,Covers topics superficially without adequate depth or clarity.,negative,1.9,4th Year,2022-08-14
+FBK0027,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 1,2023-24,communication,Communicates very clearly and ensures all doubts are addressed.,positive,4.5,1st Year,2021-09-11
+FBK0008,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 4,2023-24,behavior,"Shows clear favoritism towards certain students, which is unfair.",negative,1.8,1st Year,2022-09-13
+FBK0450,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 1,2021-22,motivation,"Shows zero enthusiasm, making even interesting subjects feel boring.",negative,1.8,1st Year,2021-09-20
+FBK0109,FAC003,Dr. Suresh Patel,Electronics,9,Signal Processing,Semester 5,2023-24,availability,Available during office hours but difficult to reach at other times.,neutral,3.1,1st Year,2023-08-20
+FBK0038,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 4,2021-22,assessment,Provides detailed and constructive feedback on all assignments.,positive,4.9,3rd Year,2024-07-21
+FBK0158,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 6,2021-22,professionalism,"Always punctual, well-prepared, and highly professional in conduct.",positive,4.6,3rd Year,2023-02-23
+FBK0463,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 3,2021-22,availability,Responds to student queries promptly even outside class hours.,positive,4.4,3rd Year,2022-03-14
+FBK0119,FAC003,Dr. Suresh Patel,Electronics,9,Embedded Systems,Semester 3,2024-25,motivation,Neither demotivating nor particularly inspiring in class.,neutral,3.7,1st Year,2024-02-28
+FBK0115,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 8,2023-24,assessment,Assignments are challenging but relevant and well-designed.,positive,3.8,3rd Year,2024-09-10
+FBK0182,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 2,2024-25,behavior,Behavior in class is acceptable but not particularly encouraging.,neutral,3.4,3rd Year,2024-04-16
+FBK0177,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 4,2023-24,assessment,The grading criteria is never clearly communicated to students.,negative,1.9,3rd Year,2021-09-06
+FBK0145,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 8,2023-24,assessment,Provides detailed and constructive feedback on all assignments.,positive,5.0,1st Year,2023-11-12
+FBK0394,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 5,2021-22,behavior,"Very encouraging and creates a positive, inclusive classroom environment.",positive,4.8,4th Year,2022-02-18
+FBK0377,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 8,2021-22,assessment,Assignments are reasonable but lack clear guidelines at times.,neutral,3.2,2nd Year,2022-12-17
+FBK0311,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 3,2021-22,assessment,Returns graded papers on time with helpful comments for improvement.,positive,4.0,1st Year,2022-05-03
+FBK0209,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 5,2021-22,professionalism,Dresses professionally and sets a great example for students.,positive,4.6,4th Year,2022-11-26
+FBK0212,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 1,2022-23,availability,Very approachable; students feel comfortable seeking help anytime.,positive,4.3,2nd Year,2024-07-23
+FBK0442,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 1,2023-24,behavior,"Very encouraging and creates a positive, inclusive classroom environment.",positive,4.5,4th Year,2022-04-14
+FBK0142,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 3,2023-24,behavior,"Very encouraging and creates a positive, inclusive classroom environment.",positive,4.2,3rd Year,2023-04-03
+FBK0363,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 3,2021-22,assessment,"Grading is fine overall, though feedback could be more detailed.",neutral,3.2,1st Year,2023-04-24
+FBK0068,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 8,2021-22,teaching,Difficult to understand the explanations given during lectures.,negative,1.0,4th Year,2023-06-12
+FBK0205,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 2,2022-23,assessment,Exam questions are directly aligned with what is taught in class.,positive,4.3,1st Year,2023-08-16
+FBK0169,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 2,2023-24,assessment,Grading is fair and transparent with clear rubrics provided.,positive,4.5,2nd Year,2023-02-07
+FBK0481,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 7,2022-23,professionalism,Unprepared for lectures; seems to improvise rather than plan.,negative,2.1,3rd Year,2024-02-03
+FBK0432,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 5,2024-25,behavior,Behavior in class is acceptable but not particularly encouraging.,neutral,3.7,3rd Year,2023-01-24
+FBK0429,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 7,2021-22,availability,Available during office hours but difficult to reach at other times.,neutral,3.5,1st Year,2023-12-10
+FBK0110,FAC003,Dr. Suresh Patel,Electronics,9,Embedded Systems,Semester 5,2022-23,assessment,Provides detailed and constructive feedback on all assignments.,positive,4.9,3rd Year,2022-08-23
+FBK0326,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 7,2022-23,professionalism,Generally professional but occasionally arrives slightly late.,neutral,2.9,2nd Year,2021-08-12
+FBK0146,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 7,2023-24,professionalism,Handles administrative tasks efficiently and without delay.,positive,4.5,3rd Year,2022-08-28
+FBK0093,FAC002,Prof. Anitha Rao,Mathematics,22,Calculus,Semester 4,2023-24,assessment,Takes weeks to return graded assignments with no explanation.,negative,2.1,2nd Year,2023-01-11
+FBK0153,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 2,2022-23,communication,Responds to emails but the replies are often very brief.,neutral,3.0,1st Year,2022-10-21
+FBK0356,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 6,2022-23,motivation,Neither demotivating nor particularly inspiring in class.,neutral,3.6,2nd Year,2023-07-15
+FBK0279,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 6,2021-22,behavior,Neither overly friendly nor hostile; maintains a neutral classroom tone.,neutral,3.2,1st Year,2022-10-22
+FBK0084,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 2,2022-23,teaching,Covers the syllabus thoroughly and ensures every student understands.,positive,4.6,3rd Year,2022-07-11
+FBK0426,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 8,2023-24,professionalism,Follows the course plan rigorously and respects students' time.,positive,4.8,4th Year,2022-01-20
+FBK0166,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 4,2024-25,assessment,Assignments are reasonable but lack clear guidelines at times.,neutral,2.9,1st Year,2023-07-08
+FBK0267,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 7,2023-24,teaching,One of the best teachers I have had; always well-prepared for class.,positive,4.7,3rd Year,2022-01-05
+FBK0200,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 7,2022-23,availability,Always available during office hours and beyond for student help.,positive,3.9,2nd Year,2023-04-02
+FBK0223,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 3,2024-25,behavior,Patient with students who ask repeated questions during lectures.,positive,4.1,3rd Year,2022-06-30
+FBK0075,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 4,2021-22,assessment,Assignments are challenging but relevant and well-designed.,positive,4.1,2nd Year,2023-03-09
+FBK0468,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 1,2022-23,professionalism,Frequently comes late to class without any prior notice or apology.,negative,1.5,3rd Year,2023-08-04
+FBK0211,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 4,2021-22,professionalism,Frequently comes late to class without any prior notice or apology.,negative,2.0,4th Year,2023-03-05
+FBK0245,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 7,2022-23,behavior,"Approachable, friendly, and genuinely interested in student success.",positive,4.5,3rd Year,2022-07-22
+FBK0120,FAC003,Dr. Suresh Patel,Electronics,9,Signal Processing,Semester 4,2024-25,behavior,Patient with students who ask repeated questions during lectures.,positive,3.8,4th Year,2022-09-27
+FBK0281,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 8,2023-24,teaching,"The professor breaks down difficult theories into simple, understandable steps.",positive,4.4,4th Year,2024-01-05
+FBK0298,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 4,2022-23,availability,Always available during office hours and beyond for student help.,positive,4.3,3rd Year,2023-10-25
+FBK0250,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Geotechnics,Semester 6,2022-23,assessment,Takes weeks to return graded assignments with no explanation.,negative,1.8,3rd Year,2023-03-03
+FBK0352,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 4,2021-22,assessment,Provides detailed and constructive feedback on all assignments.,positive,3.9,4th Year,2021-06-02
+FBK0397,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 8,2022-23,professionalism,"Always punctual, well-prepared, and highly professional in conduct.",positive,4.8,1st Year,2023-07-22
+FBK0335,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 7,2023-24,motivation,The professor is adequate but does not particularly inspire students.,neutral,3.1,3rd Year,2023-12-15
+FBK0251,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 5,2024-25,availability,Very approachable; students feel comfortable seeking help anytime.,positive,4.7,3rd Year,2022-04-09
+FBK0229,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 7,2024-25,communication,Responds to emails but the replies are often very brief.,neutral,3.0,2nd Year,2022-10-20
+FBK0419,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 2,2024-25,behavior,"Very encouraging and creates a positive, inclusive classroom environment.",positive,4.4,4th Year,2021-09-03
+FBK0273,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Geotechnics,Semester 6,2024-25,communication,Explains course expectations clearly at the beginning of the semester.,positive,4.2,3rd Year,2023-10-30
+FBK0037,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 3,2024-25,teaching,Excellent use of visual aids and interactive sessions in class.,positive,4.5,2nd Year,2021-08-25
+FBK0197,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 2,2021-22,communication,Explains things at an average level; some students may need more clarity.,neutral,3.2,2nd Year,2023-11-18
+FBK0140,FAC003,Dr. Suresh Patel,Electronics,9,Embedded Systems,Semester 8,2024-25,motivation,Always highlights the real-world importance of what is being taught.,positive,4.6,3rd Year,2022-08-16
+FBK0362,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 1,2023-24,professionalism,"Cancels classes often, disrupting the course schedule significantly.",negative,1.3,1st Year,2023-03-15
+FBK0239,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 2,2021-22,professionalism,Frequently comes late to class without any prior notice or apology.,negative,1.4,4th Year,2021-09-08
+FBK0318,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 5,2024-25,teaching,Explains concepts with remarkable clarity and real-world examples.,positive,4.9,4th Year,2023-09-02
+FBK0285,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 3,2022-23,motivation,Passionate about the subject and the enthusiasm is contagious.,positive,4.9,3rd Year,2024-07-21
+FBK0060,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 3,2024-25,availability,Shows little interest in helping students outside of regular classes.,negative,1.6,2nd Year,2024-05-29
+FBK0112,FAC003,Dr. Suresh Patel,Electronics,9,Signal Processing,Semester 6,2024-25,teaching,Does not explain concepts clearly; students are left confused.,negative,1.2,2nd Year,2022-07-17
+FBK0462,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 3,2023-24,motivation,"Does not connect the subject to real life, making it feel pointless.",negative,1.5,4th Year,2024-01-04
+FBK0263,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Surveying,Semester 3,2022-23,communication,Difficult to understand due to an unclear speaking style.,negative,2.7,4th Year,2024-06-12
+FBK0007,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 4,2023-24,assessment,Exam questions are far too difficult and unrelated to class content.,negative,1.3,1st Year,2022-05-17
+FBK0358,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 2,2024-25,behavior,Maintains a professional yet warm attitude in every interaction.,positive,4.1,2nd Year,2023-04-10
+FBK0379,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 2,2022-23,assessment,Returns graded papers on time with helpful comments for improvement.,positive,4.2,2nd Year,2023-02-06
+FBK0337,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 8,2023-24,availability,Always available during office hours and beyond for student help.,positive,4.4,4th Year,2022-11-25
+FBK0159,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 4,2022-23,communication,Responds to emails but the replies are often very brief.,neutral,3.7,2nd Year,2022-04-14
+FBK0151,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 2,2024-25,availability,Responds to student queries promptly even outside class hours.,positive,4.8,4th Year,2024-09-01
+FBK0178,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 7,2024-25,professionalism,Unprepared for lectures; seems to improvise rather than plan.,negative,1.2,4th Year,2023-08-01
+FBK0391,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 4,2022-23,motivation,Encourages students to explore the subject beyond the curriculum.,positive,4.1,2nd Year,2021-09-25
+FBK0185,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 6,2023-24,availability,Very hard to reach; does not respond to emails for days.,negative,2.0,2nd Year,2022-01-19
+FBK0282,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 8,2021-22,professionalism,"Cancels classes often, disrupting the course schedule significantly.",negative,1.6,3rd Year,2023-09-30
+FBK0011,FAC001,Dr. Ramesh Kumar,Computer Science,15,Data Structures,Semester 1,2021-22,availability,Very approachable; students feel comfortable seeking help anytime.,positive,4.4,2nd Year,2022-04-24
+FBK0378,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 4,2021-22,availability,Makes extra time available before exams to help struggling students.,positive,3.8,4th Year,2022-12-03
+FBK0104,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 8,2022-23,communication,Difficult to understand due to an unclear speaking style.,negative,2.8,3rd Year,2021-07-30
+FBK0082,FAC002,Prof. Anitha Rao,Mathematics,22,Calculus,Semester 4,2022-23,assessment,Grading is inconsistent and biased without clear justification.,negative,2.1,3rd Year,2021-11-14
+FBK0039,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 3,2022-23,professionalism,Follows the course plan rigorously and respects students' time.,positive,4.9,4th Year,2021-07-21
+FBK0313,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 6,2024-25,teaching,Teaching style is engaging and makes complex topics easy to grasp.,positive,4.5,3rd Year,2022-03-14
+FBK0168,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 8,2021-22,professionalism,"Cancels classes often, disrupting the course schedule significantly.",negative,2.4,1st Year,2021-07-09
+FBK0466,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 1,2022-23,communication,Does not communicate changes to schedule or syllabus in advance.,negative,1.2,2nd Year,2024-04-18
+FBK0295,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 4,2023-24,teaching,Rarely uses examples and the teaching feels very theoretical and dry.,negative,1.5,2nd Year,2023-12-24
+FBK0292,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 3,2024-25,availability,Makes extra time available before exams to help struggling students.,positive,4.6,3rd Year,2022-03-15
+FBK0199,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 4,2024-25,communication,Does not communicate changes to schedule or syllabus in advance.,negative,2.0,1st Year,2022-11-30
+FBK0399,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 2,2024-25,behavior,Behavior in class is acceptable but not particularly encouraging.,neutral,3.0,3rd Year,2022-05-29
+FBK0474,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 3,2021-22,teaching,Excellent use of visual aids and interactive sessions in class.,positive,4.5,2nd Year,2021-09-23
+FBK0254,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 1,2021-22,behavior,Professional demeanor overall but can sometimes seem unapproachable.,neutral,3.3,4th Year,2022-03-09
+FBK0195,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 1,2021-22,motivation,Students leave the class feeling less interested than when they arrived.,negative,1.6,1st Year,2024-08-25
+FBK0090,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 7,2024-25,availability,Always available during office hours and beyond for student help.,positive,4.8,3rd Year,2023-08-30
+FBK0147,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 4,2023-24,assessment,Grading is inconsistent and biased without clear justification.,negative,1.9,3rd Year,2022-03-30
+FBK0164,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 6,2021-22,professionalism,Unprepared for lectures; seems to improvise rather than plan.,negative,1.1,1st Year,2023-01-05
+FBK0305,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 1,2021-22,behavior,Creates a stressful classroom atmosphere with an authoritarian style.,negative,2.5,1st Year,2023-12-29
+FBK0417,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 7,2022-23,availability,Makes extra time available before exams to help struggling students.,positive,4.6,1st Year,2022-02-27
+FBK0148,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 2,2022-23,communication,Always responsive to emails and maintains clear communication.,positive,4.0,4th Year,2024-01-07
+FBK0464,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 1,2024-25,behavior,Treats all students with equal respect and professionalism.,positive,4.7,2nd Year,2021-08-15
+FBK0124,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 3,2023-24,professionalism,Generally professional but occasionally arrives slightly late.,neutral,3.1,2nd Year,2022-01-12
+FBK0366,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 3,2021-22,teaching,Highly effective teaching approach that caters to all learning styles.,positive,4.5,3rd Year,2021-06-08
+FBK0097,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 7,2023-24,behavior,"Shows clear favoritism towards certain students, which is unfair.",negative,2.6,3rd Year,2021-06-06
+FBK0144,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 6,2024-25,professionalism,Very disorganized; syllabus and deadlines change constantly.,negative,1.0,4th Year,2023-10-04
+FBK0240,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 1,2022-23,motivation,Always highlights the real-world importance of what is being taught.,positive,4.1,3rd Year,2022-09-23
+FBK0272,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 8,2022-23,availability,Office hours are too limited and do not accommodate most students.,negative,1.5,4th Year,2022-01-06
+FBK0098,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 3,2024-25,assessment,The grading criteria is never clearly communicated to students.,negative,2.0,4th Year,2023-05-08
+FBK0348,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 1,2024-25,teaching,"The professor breaks down difficult theories into simple, understandable steps.",positive,3.8,3rd Year,2024-09-09
+FBK0123,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 4,2022-23,communication,Communication is poor and instructions for assignments are unclear.,negative,1.1,3rd Year,2022-03-30
+FBK0184,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 3,2024-25,communication,Rarely responds to emails or messages sent by students.,negative,1.7,3rd Year,2023-07-02
+FBK0203,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 2,2024-25,assessment,Takes weeks to return graded assignments with no explanation.,negative,1.5,2nd Year,2022-11-24
+FBK0247,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 4,2024-25,motivation,"Shows zero enthusiasm, making even interesting subjects feel boring.",negative,2.6,2nd Year,2023-04-13
+FBK0404,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 7,2022-23,assessment,Assignments are reasonable but lack clear guidelines at times.,neutral,3.5,3rd Year,2024-02-29
+FBK0297,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 2,2022-23,professionalism,Very disorganized; syllabus and deadlines change constantly.,negative,2.0,3rd Year,2021-08-06
+FBK0494,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 8,2024-25,teaching,Decent teaching style but could benefit from more practical examples.,neutral,3.6,4th Year,2022-10-12
+FBK0299,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 6,2023-24,communication,Communication is poor and instructions for assignments are unclear.,negative,2.5,2nd Year,2023-03-25
+FBK0393,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 6,2022-23,availability,Always available during office hours and beyond for student help.,positive,4.5,4th Year,2023-06-05
+FBK0475,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 1,2023-24,communication,Excellent presentation skills; very articulate and easy to understand.,positive,4.4,1st Year,2022-08-18
+FBK0126,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 8,2024-25,teaching,One of the best teachers I have had; always well-prepared for class.,positive,4.4,3rd Year,2024-04-17
+FBK0384,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 6,2024-25,behavior,Treats all students with equal respect and professionalism.,positive,4.6,4th Year,2022-05-30
+FBK0224,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 3,2021-22,professionalism,Follows the course plan rigorously and respects students' time.,positive,4.7,3rd Year,2023-01-26
+FBK0416,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 3,2021-22,behavior,Treats all students with equal respect and professionalism.,positive,4.2,4th Year,2023-08-29
+FBK0220,FAC005,Dr. Vikram Nair,Data Science,6,Deep Learning,Semester 5,2023-24,motivation,Motivation level is average; does the job without going the extra mile.,neutral,3.3,3rd Year,2021-09-30
+FBK0130,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 7,2024-25,behavior,Treats all students with equal respect and professionalism.,positive,4.8,2nd Year,2023-09-26
+FBK0418,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 8,2022-23,motivation,Demotivates students with constant negative feedback and criticism.,negative,1.2,4th Year,2023-06-05
+FBK0288,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 4,2024-25,teaching,Skips important portions of the syllabus without explanation.,negative,1.3,1st Year,2022-11-20
+FBK0365,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 5,2023-24,teaching,"The professor breaks down difficult theories into simple, understandable steps.",positive,4.3,3rd Year,2022-09-30
+FBK0374,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 2,2024-25,professionalism,Unprepared for lectures; seems to improvise rather than plan.,negative,2.6,4th Year,2024-07-05
+FBK0290,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 2,2022-23,assessment,Assessment methods are standard; nothing exceptional or problematic.,neutral,3.0,3rd Year,2022-01-28
+FBK0353,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 3,2023-24,assessment,"Grading is fine overall, though feedback could be more detailed.",neutral,3.5,1st Year,2021-07-15
+FBK0359,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 2,2023-24,motivation,Encourages students to explore the subject beyond the curriculum.,positive,5.0,4th Year,2021-06-24
+FBK0449,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 2,2022-23,communication,Communication is poor and instructions for assignments are unclear.,negative,2.6,4th Year,2021-10-26
+FBK0339,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 5,2023-24,teaching,Difficult to understand the explanations given during lectures.,negative,1.7,2nd Year,2021-08-03
+FBK0113,FAC003,Dr. Suresh Patel,Electronics,9,Signal Processing,Semester 3,2023-24,communication,Rarely responds to emails or messages sent by students.,negative,2.0,4th Year,2023-01-26
+FBK0180,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 2,2021-22,availability,Very hard to reach; does not respond to emails for days.,negative,2.0,3rd Year,2023-01-27
+FBK0306,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 7,2022-23,teaching,Excellent use of visual aids and interactive sessions in class.,positive,4.3,2nd Year,2023-02-09
+FBK0395,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 6,2021-22,motivation,A true mentor who believes in every student's potential to succeed.,positive,4.7,2nd Year,2023-05-29
+FBK0441,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 7,2021-22,motivation,Passionate about the subject and the enthusiasm is contagious.,positive,4.7,4th Year,2022-12-24
+FBK0478,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 3,2021-22,availability,Always available during office hours and beyond for student help.,positive,4.0,2nd Year,2024-01-31
+FBK0357,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 1,2024-25,assessment,Exam questions are far too difficult and unrelated to class content.,negative,1.2,1st Year,2022-06-08
+FBK0234,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 2,2024-25,teaching,Makes every lecture interesting with relevant industry examples.,positive,4.6,1st Year,2023-01-09
+FBK0413,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 5,2024-25,assessment,Takes weeks to return graded assignments with no explanation.,negative,2.8,1st Year,2021-12-22
+FBK0165,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 7,2021-22,teaching,The professor frequently goes off-topic and wastes class time.,negative,1.8,2nd Year,2023-12-11
+FBK0137,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 3,2024-25,motivation,The class feels like a chore; there is no inspiration whatsoever.,negative,1.6,1st Year,2022-03-18
+FBK0198,FAC005,Dr. Vikram Nair,Data Science,6,Deep Learning,Semester 6,2023-24,availability,Very hard to reach; does not respond to emails for days.,negative,1.6,3rd Year,2023-08-26
+FBK0259,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 5,2021-22,assessment,Assignments are reasonable but lack clear guidelines at times.,neutral,3.4,1st Year,2021-12-09
+FBK0233,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 5,2021-22,teaching,The professor frequently goes off-topic and wastes class time.,negative,2.3,2nd Year,2024-08-28
+FBK0116,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 8,2021-22,availability,Somewhat accessible but additional availability would be helpful.,neutral,3.0,3rd Year,2022-08-28
+FBK0121,FAC003,Dr. Suresh Patel,Electronics,9,Signal Processing,Semester 1,2024-25,professionalism,Dresses professionally and sets a great example for students.,positive,4.5,3rd Year,2022-06-24
+FBK0347,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 6,2024-25,availability,Shows little interest in helping students outside of regular classes.,negative,1.6,3rd Year,2022-06-04
+FBK0225,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 7,2023-24,behavior,"Shows clear favoritism towards certain students, which is unfair.",negative,1.3,1st Year,2023-08-30
+FBK0400,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 3,2022-23,assessment,Grading is inconsistent and biased without clear justification.,negative,1.8,4th Year,2021-11-28
+FBK0336,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 3,2021-22,assessment,Grading is fair and transparent with clear rubrics provided.,positive,4.0,2nd Year,2023-12-08
+FBK0128,FAC003,Dr. Suresh Patel,Electronics,9,Embedded Systems,Semester 8,2021-22,availability,Somewhat accessible but additional availability would be helpful.,neutral,3.4,1st Year,2023-03-22
+FBK0286,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 3,2024-25,availability,Available during office hours but difficult to reach at other times.,neutral,3.5,4th Year,2021-07-30
+FBK0409,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 7,2021-22,availability,Office hours are too limited and do not accommodate most students.,negative,2.1,1st Year,2022-12-31
+FBK0108,FAC003,Dr. Suresh Patel,Electronics,9,Embedded Systems,Semester 5,2024-25,availability,Somewhat accessible but additional availability would be helpful.,neutral,3.4,3rd Year,2022-07-13
+FBK0368,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 8,2023-24,availability,Somewhat accessible but additional availability would be helpful.,neutral,3.5,1st Year,2024-06-19
+FBK0324,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 8,2023-24,behavior,Maintains a professional yet warm attitude in every interaction.,positive,4.6,1st Year,2024-03-20
+FBK0134,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 5,2023-24,professionalism,Very disorganized; syllabus and deadlines change constantly.,negative,2.6,3rd Year,2021-12-30
+FBK0361,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 7,2023-24,motivation,Passionate about the subject and the enthusiasm is contagious.,positive,4.9,4th Year,2021-12-25
+FBK0045,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 4,2023-24,teaching,Lectures are monotonous and the professor just reads from slides.,negative,1.9,4th Year,2021-10-22
+FBK0457,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 5,2022-23,availability,Available during office hours but difficult to reach at other times.,neutral,3.0,1st Year,2022-06-07
+FBK0066,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 7,2022-23,assessment,Provides detailed and constructive feedback on all assignments.,positive,4.9,1st Year,2022-10-11
+FBK0284,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Surveying,Semester 1,2021-22,availability,Makes extra time available before exams to help struggling students.,positive,4.2,1st Year,2023-05-04
+FBK0086,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 5,2024-25,professionalism,Dresses professionally and sets a great example for students.,positive,4.3,3rd Year,2024-03-21
+FBK0243,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Geotechnics,Semester 7,2022-23,motivation,Students leave the class feeling less interested than when they arrived.,negative,1.6,3rd Year,2023-07-11
+FBK0187,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 2,2024-25,behavior,"Approachable, friendly, and genuinely interested in student success.",positive,4.0,2nd Year,2023-11-29
+FBK0381,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 1,2022-23,professionalism,Handles administrative tasks efficiently and without delay.,positive,4.7,1st Year,2023-02-28
+FBK0160,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 6,2022-23,teaching,Teaching style is engaging and makes complex topics easy to grasp.,positive,4.4,4th Year,2022-04-12
+FBK0013,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 2,2023-24,motivation,Motivation level is average; does the job without going the extra mile.,neutral,3.5,4th Year,2022-04-20
+FBK0036,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 3,2024-25,teaching,Excellent use of visual aids and interactive sessions in class.,positive,4.6,4th Year,2024-07-23
+FBK0029,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 4,2021-22,motivation,Motivation level is average; does the job without going the extra mile.,neutral,3.0,1st Year,2023-10-07
+FBK0171,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 5,2024-25,teaching,The class feels disorganized and lacks a proper teaching structure.,negative,1.4,1st Year,2023-05-24
+FBK0143,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 4,2023-24,teaching,One of the best teachers I have had; always well-prepared for class.,positive,4.0,1st Year,2023-08-23
+FBK0396,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 6,2023-24,communication,Rarely responds to emails or messages sent by students.,negative,1.8,3rd Year,2024-01-06
+FBK0341,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 6,2021-22,professionalism,"Cancels classes often, disrupting the course schedule significantly.",negative,1.2,3rd Year,2021-11-01
+FBK0222,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 1,2021-22,professionalism,Handles administrative tasks efficiently and without delay.,positive,4.0,3rd Year,2024-08-07
+FBK0096,FAC002,Prof. Anitha Rao,Mathematics,22,Linear Algebra,Semester 8,2022-23,motivation,Always highlights the real-world importance of what is being taught.,positive,5.0,4th Year,2022-06-26
+FBK0052,FAC001,Dr. Ramesh Kumar,Computer Science,15,Data Structures,Semester 2,2024-25,availability,Very approachable; students feel comfortable seeking help anytime.,positive,4.6,2nd Year,2022-05-27
+FBK0241,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Surveying,Semester 4,2023-24,professionalism,Professionalism is adequate though organizational skills could improve.,neutral,3.4,2nd Year,2024-05-03
+FBK0370,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 2,2021-22,assessment,Returns graded papers on time with helpful comments for improvement.,positive,4.5,3rd Year,2024-06-13
+FBK0376,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 2,2021-22,communication,Does not communicate changes to schedule or syllabus in advance.,negative,2.4,3rd Year,2024-06-01
+FBK0179,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 5,2021-22,assessment,Assignments are reasonable but lack clear guidelines at times.,neutral,3.5,4th Year,2021-11-09
+FBK0042,FAC001,Dr. Ramesh Kumar,Computer Science,15,Data Structures,Semester 5,2023-24,teaching,Teaching style is outdated and fails to engage students.,negative,1.6,4th Year,2024-06-03
+FBK0385,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 2,2023-24,professionalism,Unprepared for lectures; seems to improvise rather than plan.,negative,1.6,1st Year,2023-08-01
+FBK0207,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 8,2022-23,teaching,Excellent use of visual aids and interactive sessions in class.,positive,4.7,2nd Year,2023-04-03
+FBK0283,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Surveying,Semester 8,2022-23,teaching,Excellent use of visual aids and interactive sessions in class.,positive,4.2,4th Year,2023-05-15
+FBK0255,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 4,2024-25,professionalism,Frequently comes late to class without any prior notice or apology.,negative,2.3,3rd Year,2021-10-02
+FBK0410,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 5,2022-23,teaching,Covers topics superficially without adequate depth or clarity.,negative,1.4,3rd Year,2023-09-18
+FBK0005,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 2,2023-24,professionalism,Handles administrative tasks efficiently and without delay.,positive,4.4,3rd Year,2024-08-26
+FBK0257,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Surveying,Semester 1,2024-25,teaching,The professor frequently goes off-topic and wastes class time.,negative,2.0,2nd Year,2022-01-06
+FBK0445,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 5,2022-23,communication,Explains things at an average level; some students may need more clarity.,neutral,3.2,4th Year,2024-07-24
+FBK0101,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 8,2021-22,communication,Does not communicate changes to schedule or syllabus in advance.,negative,1.6,4th Year,2021-07-02
+FBK0227,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 5,2023-24,availability,Office hours are too limited and do not accommodate most students.,negative,1.5,2nd Year,2021-10-06
+FBK0425,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 4,2024-25,behavior,Rude and dismissive towards students who ask questions in class.,negative,2.4,3rd Year,2023-06-15
+FBK0214,FAC005,Dr. Vikram Nair,Data Science,6,Deep Learning,Semester 4,2023-24,assessment,Exam questions are far too difficult and unrelated to class content.,negative,2.1,3rd Year,2022-09-04
+FBK0172,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 6,2021-22,communication,Communication is poor and instructions for assignments are unclear.,negative,2.2,1st Year,2023-08-09
+FBK0099,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 4,2022-23,assessment,The grading criteria is never clearly communicated to students.,negative,1.7,4th Year,2022-09-22
+FBK0293,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 1,2024-25,communication,Explains course expectations clearly at the beginning of the semester.,positive,4.5,2nd Year,2022-07-05
+FBK0216,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 7,2023-24,professionalism,Unprepared for lectures; seems to improvise rather than plan.,negative,1.2,2nd Year,2023-01-16
+FBK0062,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 7,2023-24,assessment,Grading is fair and transparent with clear rubrics provided.,positive,4.3,4th Year,2022-10-30
+FBK0048,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 6,2024-25,professionalism,Dresses professionally and sets a great example for students.,positive,4.1,4th Year,2023-11-23
+FBK0033,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 1,2023-24,communication,Great at giving clear instructions for assignments and projects.,positive,4.6,1st Year,2022-03-03
+FBK0268,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Surveying,Semester 2,2022-23,teaching,Covers the syllabus thoroughly and ensures every student understands.,positive,4.3,1st Year,2022-06-19
+FBK0328,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 1,2022-23,motivation,Incredibly inspiring; motivates students to push beyond their limits.,positive,4.5,2nd Year,2024-04-22
+FBK0201,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 8,2024-25,behavior,"Shows clear favoritism towards certain students, which is unfair.",negative,2.4,3rd Year,2024-03-15
+FBK0443,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 8,2023-24,teaching,Makes every lecture interesting with relevant industry examples.,positive,4.5,1st Year,2023-03-13
+FBK0028,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 2,2022-23,behavior,Creates a stressful classroom atmosphere with an authoritarian style.,negative,1.3,1st Year,2021-10-18
+FBK0387,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 1,2024-25,motivation,Incredibly inspiring; motivates students to push beyond their limits.,positive,4.8,2nd Year,2022-05-21
+FBK0231,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 8,2021-22,behavior,Maintains a professional yet warm attitude in every interaction.,positive,4.0,2nd Year,2024-09-07
+FBK0261,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 1,2022-23,motivation,Students leave the class feeling less interested than when they arrived.,negative,2.8,2nd Year,2024-08-04
+FBK0289,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 7,2024-25,motivation,Neither demotivating nor particularly inspiring in class.,neutral,3.7,1st Year,2023-05-14
+FBK0163,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 7,2024-25,professionalism,Handles administrative tasks efficiently and without delay.,positive,4.4,2nd Year,2022-07-14
+FBK0423,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 8,2021-22,motivation,Passionate about the subject and the enthusiasm is contagious.,positive,3.9,4th Year,2023-12-03
+FBK0139,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 1,2022-23,communication,Always responsive to emails and maintains clear communication.,positive,4.7,2nd Year,2021-09-10
+FBK0063,FAC002,Prof. Anitha Rao,Mathematics,22,Calculus,Semester 6,2022-23,professionalism,"Always punctual, well-prepared, and highly professional in conduct.",positive,4.7,1st Year,2021-08-22
+FBK0136,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 5,2021-22,professionalism,Follows the course plan rigorously and respects students' time.,positive,4.8,2nd Year,2022-12-12
+FBK0129,FAC003,Dr. Suresh Patel,Electronics,9,Signal Processing,Semester 7,2023-24,behavior,"Very encouraging and creates a positive, inclusive classroom environment.",positive,4.1,4th Year,2024-04-01
+FBK0473,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 8,2022-23,availability,Available during office hours but difficult to reach at other times.,neutral,3.3,2nd Year,2023-09-20
+FBK0009,FAC001,Dr. Ramesh Kumar,Computer Science,15,Data Structures,Semester 4,2023-24,professionalism,Dresses professionally and sets a great example for students.,positive,4.3,2nd Year,2024-03-19
+FBK0327,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 4,2023-24,behavior,Neither overly friendly nor hostile; maintains a neutral classroom tone.,neutral,3.5,2nd Year,2023-10-01
+FBK0465,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 6,2024-25,behavior,Maintains a professional yet warm attitude in every interaction.,positive,4.4,2nd Year,2023-01-17
+FBK0065,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 6,2022-23,motivation,Passionate about the subject and the enthusiasm is contagious.,positive,4.4,1st Year,2022-05-02
+FBK0301,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 4,2024-25,professionalism,"Cancels classes often, disrupting the course schedule significantly.",negative,1.4,4th Year,2022-03-19
+FBK0015,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 1,2023-24,assessment,The grading criteria is never clearly communicated to students.,negative,2.7,4th Year,2021-07-10
+FBK0157,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 2,2023-24,assessment,Assessment methods are standard; nothing exceptional or problematic.,neutral,3.4,4th Year,2023-04-04
+FBK0041,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 6,2023-24,availability,Somewhat accessible but additional availability would be helpful.,neutral,3.1,2nd Year,2022-08-31
+FBK0380,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 2,2022-23,motivation,Encourages students to explore the subject beyond the curriculum.,positive,4.1,4th Year,2022-08-07
+FBK0456,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 5,2022-23,behavior,Creates a stressful classroom atmosphere with an authoritarian style.,negative,2.0,3rd Year,2022-08-08
+FBK0401,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 7,2021-22,communication,Difficult to understand due to an unclear speaking style.,negative,1.7,1st Year,2024-05-29
+FBK0217,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 5,2024-25,teaching,Teaching style is engaging and makes complex topics easy to grasp.,positive,4.2,2nd Year,2022-07-19
+FBK0280,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 7,2023-24,motivation,Demotivates students with constant negative feedback and criticism.,negative,2.2,4th Year,2022-01-03
+FBK0431,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 3,2021-22,professionalism,Generally professional but occasionally arrives slightly late.,neutral,3.5,4th Year,2023-03-22
+FBK0427,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 5,2023-24,teaching,Rarely uses examples and the teaching feels very theoretical and dry.,negative,1.0,1st Year,2021-09-02
+FBK0338,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 1,2022-23,professionalism,Follows the course plan rigorously and respects students' time.,positive,4.8,3rd Year,2022-03-31
+FBK0237,FAC005,Dr. Vikram Nair,Data Science,6,Machine Learning,Semester 5,2024-25,communication,Communication is poor and instructions for assignments are unclear.,negative,2.5,4th Year,2024-05-25
+FBK0208,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 6,2024-25,behavior,"Approachable, friendly, and genuinely interested in student success.",positive,5.0,3rd Year,2024-01-29
+FBK0213,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 3,2024-25,assessment,Assignments are reasonable but lack clear guidelines at times.,neutral,3.3,3rd Year,2024-06-23
+FBK0296,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 2,2023-24,behavior,Unprofessional behavior that makes students feel unwelcome.,negative,2.0,3rd Year,2024-06-15
+FBK0454,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 3,2024-25,availability,Available during office hours but difficult to reach at other times.,neutral,3.3,3rd Year,2022-03-23
+FBK0252,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 8,2023-24,communication,Explains course expectations clearly at the beginning of the semester.,positive,4.5,3rd Year,2024-02-26
+FBK0485,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 5,2023-24,availability,Shows little interest in helping students outside of regular classes.,negative,1.3,3rd Year,2023-08-25
+FBK0455,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 3,2021-22,assessment,Exam questions are far too difficult and unrelated to class content.,negative,2.7,1st Year,2021-06-11
+FBK0304,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 5,2023-24,availability,Makes extra time available before exams to help struggling students.,positive,4.8,3rd Year,2023-04-23
+FBK0351,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 3,2022-23,behavior,Patient with students who ask repeated questions during lectures.,positive,4.9,4th Year,2024-06-15
+FBK0270,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 3,2024-25,teaching,One of the best teachers I have had; always well-prepared for class.,positive,4.7,2nd Year,2022-03-12
+FBK0202,FAC005,Dr. Vikram Nair,Data Science,6,Deep Learning,Semester 4,2023-24,teaching,One of the best teachers I have had; always well-prepared for class.,positive,4.4,1st Year,2021-09-12
+FBK0162,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 4,2022-23,motivation,"Does not connect the subject to real life, making it feel pointless.",negative,2.1,3rd Year,2024-01-17
+FBK0044,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 2,2024-25,behavior,Patient with students who ask repeated questions during lectures.,positive,4.3,2nd Year,2022-11-04
+FBK0218,FAC005,Dr. Vikram Nair,Data Science,6,Deep Learning,Semester 4,2021-22,professionalism,Unprepared for lectures; seems to improvise rather than plan.,negative,1.2,2nd Year,2022-09-20
+FBK0402,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 1,2021-22,communication,Speaks too softly; students at the back cannot hear the lectures.,negative,2.6,2nd Year,2022-09-07
+FBK0191,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 2,2022-23,motivation,Students leave the class feeling less interested than when they arrived.,negative,1.7,3rd Year,2021-10-30
+FBK0310,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 7,2021-22,professionalism,Follows the course plan rigorously and respects students' time.,positive,4.4,1st Year,2021-12-29
+FBK0260,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 3,2021-22,availability,Makes extra time available before exams to help struggling students.,positive,3.9,4th Year,2023-11-06
+FBK0106,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 7,2022-23,availability,Very hard to reach; does not respond to emails for days.,negative,1.3,4th Year,2024-09-07
+FBK0054,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 7,2024-25,motivation,Students leave the class feeling less interested than when they arrived.,negative,2.1,2nd Year,2024-01-29
+FBK0390,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 8,2021-22,motivation,The class feels like a chore; there is no inspiration whatsoever.,negative,1.5,3rd Year,2022-12-19
+FBK0002,FAC001,Dr. Ramesh Kumar,Computer Science,15,Data Structures,Semester 4,2024-25,teaching,"The professor breaks down difficult theories into simple, understandable steps.",positive,4.4,2nd Year,2023-12-07
+FBK0438,FAC009,Dr. Rajesh Iyer,Information Technology,8,IoT,Semester 4,2023-24,teaching,Skips important portions of the syllabus without explanation.,negative,2.6,1st Year,2023-07-22
+FBK0479,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Systems,Semester 2,2024-25,behavior,Creates a stressful classroom atmosphere with an authoritarian style.,negative,1.9,2nd Year,2024-06-09
+FBK0050,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 4,2022-23,professionalism,Generally professional but occasionally arrives slightly late.,neutral,3.4,1st Year,2021-09-03
+FBK0420,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 6,2021-22,teaching,Makes every lecture interesting with relevant industry examples.,positive,3.8,4th Year,2022-10-23
+FBK0081,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 8,2024-25,professionalism,Follows the course plan rigorously and respects students' time.,positive,4.7,3rd Year,2023-10-27
+FBK0206,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 3,2022-23,assessment,Exam questions are far too difficult and unrelated to class content.,negative,2.0,4th Year,2024-03-21
+FBK0035,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 1,2021-22,communication,Rarely responds to emails or messages sent by students.,negative,1.9,4th Year,2022-12-19
+FBK0264,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Structural Analysis,Semester 6,2021-22,assessment,Grading is fair and transparent with clear rubrics provided.,positive,4.7,1st Year,2023-11-13
+FBK0367,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 4,2022-23,availability,Makes extra time available before exams to help struggling students.,positive,4.0,3rd Year,2021-11-15
+FBK0092,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 7,2021-22,professionalism,Frequently comes late to class without any prior notice or apology.,negative,2.2,2nd Year,2024-04-27
+FBK0340,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 3,2021-22,availability,Available during office hours but difficult to reach at other times.,neutral,3.0,1st Year,2021-10-05
+FBK0470,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 2,2023-24,behavior,Unprofessional behavior that makes students feel unwelcome.,negative,2.2,4th Year,2022-08-31
+FBK0053,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 2,2024-25,professionalism,Professionalism is adequate though organizational skills could improve.,neutral,2.9,2nd Year,2024-01-08
+FBK0346,FAC008,Prof. Sonia Gupta,Chemistry,20,Analytical Chemistry,Semester 4,2021-22,assessment,Assignments are challenging but relevant and well-designed.,positive,4.0,4th Year,2023-06-06
+FBK0265,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Geotechnics,Semester 6,2021-22,communication,Responds to emails but the replies are often very brief.,neutral,3.4,3rd Year,2023-12-10
+FBK0242,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 7,2024-25,communication,Always responsive to emails and maintains clear communication.,positive,3.9,1st Year,2023-05-07
+FBK0014,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 2,2023-24,availability,Responds to student queries promptly even outside class hours.,positive,5.0,2nd Year,2022-04-10
+FBK0316,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Thermodynamics,Semester 6,2023-24,communication,Does not communicate changes to schedule or syllabus in advance.,negative,1.1,2nd Year,2023-08-02
+FBK0089,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 8,2021-22,behavior,Discourages participation by mocking incorrect student answers.,negative,1.3,4th Year,2023-05-14
+FBK0388,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 5,2024-25,professionalism,Dresses professionally and sets a great example for students.,positive,4.5,4th Year,2023-05-16
+FBK0274,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 8,2023-24,professionalism,Generally professional but occasionally arrives slightly late.,neutral,3.1,2nd Year,2023-08-25
+FBK0167,FAC004,Prof. Meena Sharma,Physics,18,Optics,Semester 3,2022-23,communication,Communicates very clearly and ensures all doubts are addressed.,positive,4.8,1st Year,2023-01-09
+FBK0329,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 5,2023-24,teaching,"Teaching is average; some topics are explained well, others not so much.",neutral,3.6,1st Year,2024-07-07
+FBK0489,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 5,2022-23,professionalism,Professionalism is adequate though organizational skills could improve.,neutral,3.3,1st Year,2024-04-11
+FBK0135,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 2,2023-24,behavior,"Shows clear favoritism towards certain students, which is unfair.",negative,2.2,3rd Year,2022-01-22
+FBK0307,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 5,2021-22,communication,Responds to emails but the replies are often very brief.,neutral,3.0,3rd Year,2022-05-05
+FBK0477,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 8,2021-22,professionalism,Unprepared for lectures; seems to improvise rather than plan.,negative,1.3,2nd Year,2023-07-15
+FBK0320,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 2,2023-24,communication,Communication is adequate but could be more proactive with updates.,neutral,3.3,4th Year,2022-10-02
+FBK0244,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 5,2022-23,communication,Difficult to understand due to an unclear speaking style.,negative,1.4,4th Year,2021-09-27
+FBK0055,FAC001,Dr. Ramesh Kumar,Computer Science,15,DBMS,Semester 8,2022-23,availability,Very approachable; students feel comfortable seeking help anytime.,positive,4.8,3rd Year,2023-11-18
+FBK0364,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 3,2024-25,behavior,Behavior in class is acceptable but not particularly encouraging.,neutral,3.5,2nd Year,2021-09-18
+FBK0051,FAC001,Dr. Ramesh Kumar,Computer Science,15,Data Structures,Semester 8,2024-25,communication,Explains things at an average level; some students may need more clarity.,neutral,3.6,2nd Year,2023-07-27
+FBK0453,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 2,2023-24,assessment,"Grading is fine overall, though feedback could be more detailed.",neutral,3.1,4th Year,2023-07-22
+FBK0175,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 8,2022-23,assessment,"Grading is fine overall, though feedback could be more detailed.",neutral,3.6,2nd Year,2021-10-08
+FBK0446,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 8,2022-23,professionalism,Frequently comes late to class without any prior notice or apology.,negative,1.2,2nd Year,2021-08-21
+FBK0190,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 2,2021-22,assessment,Exam questions are far too difficult and unrelated to class content.,negative,1.8,3rd Year,2023-08-25
+FBK0493,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 2,2021-22,availability,Available during office hours but difficult to reach at other times.,neutral,3.1,3rd Year,2023-04-28
+FBK0188,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 5,2023-24,teaching,Decent teaching style but could benefit from more practical examples.,neutral,3.4,2nd Year,2022-05-23
+FBK0170,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 2,2021-22,teaching,One of the best teachers I have had; always well-prepared for class.,positive,4.6,4th Year,2024-06-02
+FBK0059,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 4,2024-25,assessment,Assignments are challenging but relevant and well-designed.,positive,4.8,2nd Year,2022-12-11
+FBK0049,FAC001,Dr. Ramesh Kumar,Computer Science,15,Operating Systems,Semester 2,2023-24,motivation,Always highlights the real-world importance of what is being taught.,positive,4.8,3rd Year,2021-12-09
+FBK0345,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 8,2024-25,teaching,The class feels disorganized and lacks a proper teaching structure.,negative,1.4,4th Year,2021-10-03
+FBK0236,FAC005,Dr. Vikram Nair,Data Science,6,Data Visualization,Semester 2,2022-23,availability,Very approachable; students feel comfortable seeking help anytime.,positive,4.6,4th Year,2024-05-19
+FBK0253,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Surveying,Semester 3,2022-23,motivation,"Does not connect the subject to real life, making it feel pointless.",negative,1.8,4th Year,2022-06-12
+FBK0022,FAC001,Dr. Ramesh Kumar,Computer Science,15,CN,Semester 8,2021-22,communication,Explains course expectations clearly at the beginning of the semester.,positive,4.2,1st Year,2021-10-03
+FBK0314,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,CAD/CAM,Semester 1,2023-24,communication,Communicates very clearly and ensures all doubts are addressed.,positive,4.1,2nd Year,2024-04-26
+FBK0460,FAC010,Prof. Priya Balan,Electrical Engineering,14,Power Electronics,Semester 6,2023-24,assessment,Assignment feedback is vague and unhelpful for improvement.,negative,1.6,2nd Year,2024-08-02
+FBK0161,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 8,2021-22,communication,Great at giving clear instructions for assignments and projects.,positive,4.8,4th Year,2023-06-17
+FBK0277,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Geotechnics,Semester 8,2022-23,professionalism,"Always punctual, well-prepared, and highly professional in conduct.",positive,4.8,3rd Year,2022-10-09
+FBK0444,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cybersecurity,Semester 7,2024-25,behavior,"Very encouraging and creates a positive, inclusive classroom environment.",positive,4.4,1st Year,2023-05-17
+FBK0192,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 3,2024-25,availability,Office hours are too limited and do not accommodate most students.,negative,1.2,1st Year,2022-02-10
+FBK0386,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 4,2022-23,teaching,Highly effective teaching approach that caters to all learning styles.,positive,4.7,2nd Year,2022-12-04
+FBK0294,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 7,2024-25,professionalism,Handles administrative tasks efficiently and without delay.,positive,4.3,4th Year,2022-05-09
+FBK0414,FAC009,Dr. Rajesh Iyer,Information Technology,8,Cloud Computing,Semester 6,2024-25,professionalism,"Always punctual, well-prepared, and highly professional in conduct.",positive,4.8,1st Year,2021-12-12
+FBK0344,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Manufacturing,Semester 5,2023-24,motivation,Encourages students to explore the subject beyond the curriculum.,positive,4.1,4th Year,2022-04-01
+FBK0258,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Surveying,Semester 6,2023-24,teaching,Rarely uses examples and the teaching feels very theoretical and dry.,negative,1.3,4th Year,2021-11-09
+FBK0309,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 1,2021-22,communication,Communication is poor and instructions for assignments are unclear.,negative,2.1,3rd Year,2022-02-02
+FBK0150,FAC004,Prof. Meena Sharma,Physics,18,Mechanics,Semester 6,2021-22,availability,Responds to student queries promptly even outside class hours.,positive,4.8,3rd Year,2024-01-02
+FBK0131,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 6,2024-25,assessment,Assignments are reasonable but lack clear guidelines at times.,neutral,3.2,3rd Year,2022-11-05
+FBK0152,FAC004,Prof. Meena Sharma,Physics,18,Quantum Physics,Semester 4,2023-24,behavior,Neither overly friendly nor hostile; maintains a neutral classroom tone.,neutral,3.6,4th Year,2024-03-23
+FBK0360,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 1,2021-22,assessment,Provides detailed and constructive feedback on all assignments.,positive,4.2,4th Year,2023-11-15
+FBK0100,FAC002,Prof. Anitha Rao,Mathematics,22,Statistics,Semester 7,2024-25,professionalism,Frequently comes late to class without any prior notice or apology.,negative,1.6,2nd Year,2024-03-11
+FBK0373,FAC008,Prof. Sonia Gupta,Chemistry,20,Physical Chemistry,Semester 2,2024-25,communication,Communication is adequate but could be more proactive with updates.,neutral,3.0,2nd Year,2022-03-30
+FBK0088,FAC002,Prof. Anitha Rao,Mathematics,22,Calculus,Semester 5,2021-22,communication,Explains things at an average level; some students may need more clarity.,neutral,3.4,2nd Year,2024-01-20
+FBK0459,FAC010,Prof. Priya Balan,Electrical Engineering,14,Electric Machines,Semester 6,2022-23,teaching,Highly effective teaching approach that caters to all learning styles.,positive,4.4,2nd Year,2021-12-22
+FBK0331,FAC007,Dr. Arjun Mehta,Mechanical Engineering,12,Robotics,Semester 1,2022-23,professionalism,"Cancels classes often, disrupting the course schedule significantly.",negative,1.3,3rd Year,2021-06-20
+FBK0215,FAC005,Dr. Vikram Nair,Data Science,6,Big Data,Semester 6,2024-25,assessment,Assignment feedback is vague and unhelpful for improvement.,negative,2.2,3rd Year,2024-07-22
+FBK0467,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 8,2023-24,communication,Excellent presentation skills; very articulate and easy to understand.,positive,4.5,1st Year,2022-08-23
+FBK0122,FAC003,Dr. Suresh Patel,Electronics,9,VLSI,Semester 1,2021-22,teaching,Lectures are informative but slightly difficult to follow at times.,neutral,3.0,3rd Year,2022-10-12
+FBK0496,FAC010,Prof. Priya Balan,Electrical Engineering,14,Control Systems,Semester 6,2024-25,availability,Very hard to reach; does not respond to emails for days.,negative,2.2,3rd Year,2024-04-23
+FBK0021,FAC001,Dr. Ramesh Kumar,Computer Science,15,AI,Semester 8,2022-23,motivation,Students leave the class feeling less interested than when they arrived.,negative,1.2,4th Year,2023-09-12
+FBK0189,FAC004,Prof. Meena Sharma,Physics,18,Thermodynamics,Semester 3,2022-23,professionalism,Follows the course plan rigorously and respects students' time.,positive,3.9,4th Year,2021-07-24
+FBK0072,FAC002,Prof. Anitha Rao,Mathematics,22,Discrete Math,Semester 1,2022-23,assessment,Exam questions are far too difficult and unrelated to class content.,negative,1.5,1st Year,2022-10-08
+FBK0107,FAC003,Dr. Suresh Patel,Electronics,9,Digital Circuits,Semester 8,2023-24,communication,Always responsive to emails and maintains clear communication.,positive,4.4,2nd Year,2021-10-30
+FBK0271,FAC006,Prof. Lakshmi Devi,Civil Engineering,25,Fluid Mechanics,Semester 7,2023-24,assessment,Assignments are challenging but relevant and well-designed.,positive,4.0,4th Year,2023-02-04
+FBK0349,FAC008,Prof. Sonia Gupta,Chemistry,20,Organic Chemistry,Semester 5,2021-22,communication,Communication is adequate but could be more proactive with updates.,neutral,3.1,2nd Year,2024-08-23
+FBK0436,FAC009,Dr. Rajesh Iyer,Information Technology,8,Web Development,Semester 4,2023-24,teaching,Excellent use of visual aids and interactive sessions in class.,positive,3.9,2nd Year,2023-01-08
+FBK0103,FAC003,Dr. Suresh Patel,Electronics,9,Embedded Systems,Semester 1,2021-22,professionalism,Very disorganized; syllabus and deadlines change constantly.,negative,2.7,2nd Year,2023-01-10
